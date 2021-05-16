@@ -23,5 +23,33 @@ While many have been released, We commonly see four types
 
 ***
 
+RPC
+- Organized in Terms of : Local Procedure Calling
+- Format : JSON, XML, Protobuf, Thrift, Flatbuffers
+- Learning Curve : Easy
+- Community : Large
+- Use Cases : 
+-- Command and Action Oriented API
+-- Internal high performance communcation in microservices systems
+
+- Organized in Terms of : envolped mesage structure
+- Format : XML Only
+- Learning Curve : Diffocult
+- Community : Small
+- Use Cases : 
+Payment Gateways , Identity Managment, CRM solutions , Financial and Communicaiton, Telecommunication, Legacy Systems
+
+- Organized in Terms of 
+- Format
+- Learning Curve
+- Community
+- Use Cases 
+
+- Organized in Terms of 
+- Format
+- Learning Curve
+- Community
+- Use Cases 
+
 
 
